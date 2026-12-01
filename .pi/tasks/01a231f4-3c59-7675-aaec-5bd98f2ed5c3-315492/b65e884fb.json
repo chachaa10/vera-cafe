@@ -1,0 +1,28 @@
+{
+  "id": "b65e884fb",
+  "name": "Pages deployment",
+  "command": "gh run watch 46665341640 --repo chachaa10/vera-cafe --exit-status",
+  "status": "completed",
+  "outputPath": ".pi/tasks/01a231f4-3c59-7675-aaec-5bd98f2ed5c3-315492/b65e884fb.output",
+  "cwd": "/home/chalex/projects/vera-cafe",
+  "startTime": 1796134555241,
+  "endTime": 1796134577460,
+  "exitCode": 0,
+  "signal": null,
+  "pid": 317468,
+  "bytesWritten": 1614,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 900,
+  "shellPolicy": {
+    "policy": "inherit",
+    "executable": "/usr/bin/zsh",
+    "argvPrefix": [
+      "-c"
+    ],
+    "dialect": "posix"
+  }
+}

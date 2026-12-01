@@ -1,0 +1,56 @@
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main Deploy static site to GitHub Pages · 46665341640
+Triggered via push less than a minute ago
+
+JOBS
+* deploy (ID 142705623688)
+  ✓ Set up job
+  ✓ Checkout
+  ✓ Configure Pages
+  * Upload site artifact
+  * Deploy to GitHub Pages
+  * Post Checkout
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main Deploy static site to GitHub Pages · 46665341640
+Triggered via push less than a minute ago
+
+JOBS
+* deploy (ID 142705623688)
+  ✓ Set up job
+  ✓ Checkout
+  ✓ Configure Pages
+  ✓ Upload site artifact
+  * Deploy to GitHub Pages
+  * Post Checkout
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main Deploy static site to GitHub Pages · 46665341640
+Triggered via push less than a minute ago
+
+JOBS
+* deploy (ID 142705623688)
+  ✓ Set up job
+  ✓ Checkout
+  ✓ Configure Pages
+  ✓ Upload site artifact
+  ✓ Deploy to GitHub Pages
+  * Post Checkout
+✓ main Deploy static site to GitHub Pages · 46665341640
+Triggered via push less than a minute ago
+
+JOBS
+✓ deploy in 25s (ID 142705623688)
+  ✓ Set up job
+  ✓ Checkout
+  ✓ Configure Pages
+  ✓ Upload site artifact
+  ✓ Deploy to GitHub Pages
+  ✓ Post Checkout
+  ✓ Complete job
+
+ANNOTATIONS
+! Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/configure-pages@v5, actions/deploy-pages@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+deploy: .github#4
+
