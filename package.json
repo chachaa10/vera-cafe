@@ -1,0 +1,33 @@
+{
+  "name": "vera-cafe",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "A responsive React landing page for Vera Cafe.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chachaa10/vera-cafe.git"
+  },
+  "keywords": [
+    "cafe",
+    "landing-page",
+    "react",
+    "vite",
+    "threejs"
+  ],
+  "license": "UNLICENSED",
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.3.0",
+    "vite": "8.4.0"
+  }
+}
