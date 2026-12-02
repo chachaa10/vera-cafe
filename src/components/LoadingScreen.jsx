@@ -10,7 +10,7 @@ export default function LoadingScreen({ onDone }) {
     let cancelled = false;
     let exitTimer;
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const minimum = reduceMotion ? 320 : 1400;
+    const minimum = reduceMotion ? 320 : 2500;
 
     const hero = new Image();
     hero.src = imageUrl('hero.webp');
