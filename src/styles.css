@@ -204,8 +204,10 @@ body.has-velocity-cursor select {
 }
 
 .kicker span {
+  display: inline-block;
   color: var(--gold);
   font-size: 1rem;
+  animation: sparkle-breathe 5s var(--ease) infinite;
 }
 
 .kicker--light {
@@ -740,14 +742,30 @@ body.has-velocity-cursor select {
   width: 60vw;
   height: 60vw;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(215, 167, 92, 0.13), transparent 68%);
+  background: radial-gradient(circle, rgba(215, 167, 92, 0.14), transparent 68%);
   content: '';
   pointer-events: none;
+  animation: lantern-drift 18s var(--ease) infinite alternate;
+}
+
+.featured::after {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 12% 22%, rgba(215, 167, 92, 0.5) 0 1px, transparent 2px),
+    radial-gradient(circle at 78% 16%, rgba(247, 240, 227, 0.38) 0 1px, transparent 2px),
+    radial-gradient(circle at 44% 72%, rgba(215, 167, 92, 0.42) 0 1px, transparent 2px),
+    radial-gradient(circle at 88% 64%, rgba(247, 240, 227, 0.3) 0 1px, transparent 2px);
+  content: '';
+  opacity: 0.32;
+  pointer-events: none;
+  animation: dust-float 24s linear infinite;
 }
 
 .featured .container,
 .gallery .container {
   position: relative;
+  z-index: 1;
 }
 
 .section-head--light h2 {
@@ -998,6 +1016,7 @@ body.has-velocity-cursor select {
 }
 
 .menu-tab {
+  position: relative;
   min-width: 120px;
   min-height: 46px;
   padding: 0 20px;
@@ -1015,6 +1034,19 @@ body.has-velocity-cursor select {
 .menu-tab.is-active {
   background: var(--ink);
   color: var(--cream);
+}
+
+.menu-tab.is-active::after {
+  position: absolute;
+  right: 14px;
+  bottom: 10px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--gold-light);
+  box-shadow: 0 0 12px rgba(247, 240, 227, 0.75);
+  content: '';
+  animation: sparkle-breathe 3.2s var(--ease) infinite;
 }
 
 .accordion {
@@ -1235,13 +1267,41 @@ body.has-velocity-cursor select {
 }
 
 .about__photo {
+  position: relative;
   aspect-ratio: 1;
   overflow: hidden;
   border-radius: 48% 48% 26px 26px;
   box-shadow: var(--shadow);
+  isolation: isolate;
+}
+
+.about__photo::after {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: radial-gradient(circle at 54% 36%, rgba(215, 167, 92, 0.24), transparent 58%);
+  content: '';
+  pointer-events: none;
+  animation: firelight 6s var(--ease) infinite alternate;
+}
+
+.about__photo::before {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background-image:
+    radial-gradient(circle at 42% 62%, rgba(247, 214, 150, 0.85) 0 1px, transparent 2px),
+    radial-gradient(circle at 58% 42%, rgba(215, 167, 92, 0.7) 0 1px, transparent 2px),
+    radial-gradient(circle at 66% 66%, rgba(247, 214, 150, 0.65) 0 1px, transparent 2px);
+  content: '';
+  opacity: 0.55;
+  pointer-events: none;
+  animation: ember-drift 11s linear infinite;
 }
 
 .about__photo img {
+  position: relative;
+  z-index: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -1273,6 +1333,7 @@ body.has-velocity-cursor select {
 
 .photo-button {
   position: relative;
+  isolation: isolate;
   grid-column: span 4;
   aspect-ratio: 1;
   overflow: hidden;
@@ -1292,6 +1353,25 @@ body.has-velocity-cursor select {
 .gallery.is-visible .photo-button {
   opacity: 1;
   transform: none;
+}
+
+.photo-button::after {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+  background: radial-gradient(circle at 50% 110%, rgba(215, 167, 92, 0.34), transparent 62%);
+  content: '';
+  opacity: 0.1;
+  pointer-events: none;
+  transition: opacity 900ms var(--ease);
+  animation: photo-glow 2.4s var(--ease) backwards;
+  animation-delay: calc(var(--photo-index) * 110ms + 320ms);
+}
+
+.photo-button:hover::after {
+  opacity: 0.42;
+  transition-delay: 0ms;
 }
 
 .photo-button:nth-child(1),
@@ -1326,6 +1406,7 @@ body.has-velocity-cursor select {
 
 .photo-button__icon {
   position: absolute;
+  z-index: 2;
   right: 16px;
   bottom: 16px;
   display: grid;
@@ -1490,6 +1571,7 @@ body.has-velocity-cursor select {
   box-shadow: 0 22px 50px rgba(4, 43, 49, 0.16);
 }
 
+  isolation: isolate;
 .map-card iframe {
   position: absolute;
   inset: 0;
@@ -1497,13 +1579,23 @@ body.has-velocity-cursor select {
   height: 100%;
   border: 0;
   filter: invert(0.88) hue-rotate(180deg) saturate(0.7) contrast(0.9);
+.map-card::after {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: radial-gradient(circle at 22% 18%, rgba(215, 167, 92, 0.3), transparent 48%);
+  content: '';
+  pointer-events: none;
+  animation: firelight 8s var(--ease) infinite alternate-reverse;
+}
+
 }
 
 .map-card__link {
   position: absolute;
   right: 16px;
   bottom: 16px;
-  z-index: 1;
+  z-index: 2;
   padding: 10px 16px;
   border-radius: 999px;
   background: rgba(4, 43, 49, 0.92);
@@ -1530,12 +1622,30 @@ body.has-velocity-cursor select {
 
 .footer__inner {
   display: flex;
+  position: relative;
   align-items: center;
+  overflow: hidden;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 24px;
 }
+.site-footer::before {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 8% 26%, rgba(215, 167, 92, 0.55) 0 1px, transparent 2px),
+    radial-gradient(circle at 62% 18%, rgba(247, 240, 227, 0.4) 0 1px, transparent 2px),
+    radial-gradient(circle at 88% 72%, rgba(215, 167, 92, 0.45) 0 1px, transparent 2px),
+    radial-gradient(circle at 34% 84%, rgba(247, 240, 227, 0.3) 0 1px, transparent 2px);
+  content: '';
+  opacity: 0.38;
+  pointer-events: none;
+  animation: dust-float 28s linear infinite reverse;
+}
 
+
+  position: relative;
+  z-index: 1;
 .footer__brand {
   display: inline-flex;
   align-items: center;
@@ -1681,6 +1791,92 @@ body.has-velocity-cursor select {
 }
 
 /* Responsive */
+@keyframes sparkle-breathe {
+  0%,
+  100% {
+    opacity: 0.62;
+    transform: rotate(-8deg) scale(0.88);
+  }
+  50% {
+    opacity: 1;
+    transform: rotate(8deg) scale(1.12);
+  }
+}
+
+@keyframes lantern-drift {
+  from {
+    opacity: 0.75;
+    transform: translate3d(-3%, 2%, 0) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(5%, -4%, 0) scale(1.08);
+  }
+}
+
+@keyframes dust-float {
+  from {
+    transform: translate3d(0, 3%, 0);
+  }
+  to {
+    transform: translate3d(-3%, -5%, 0);
+  }
+}
+
+@keyframes firelight {
+  from {
+    opacity: 0.55;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes ember-drift {
+  from {
+    opacity: 0.18;
+    transform: translate3d(0, 12%, 0);
+  }
+  50% {
+    opacity: 0.6;
+  }
+  to {
+    opacity: 0.05;
+    transform: translate3d(4%, -18%, 0);
+  }
+}
+
+@keyframes photo-glow {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 0.1;
+  }
+}
+
+@keyframes overlay-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes lightbox-in {
+  from {
+    opacity: 0;
+    transform: translateY(22px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 
 @media (max-width: 1024px) {
   .site-nav {
