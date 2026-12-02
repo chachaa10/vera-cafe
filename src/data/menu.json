@@ -1,0 +1,977 @@
+{
+  "featuredItems": [
+    {
+      "name": "Matcha Strawberry Cream",
+      "description": "Fresh, creamy, and perfectly paired, a match made in Vera.",
+      "price": "245",
+      "image": "featured-matcha.webp",
+      "imageAlt": "Layered green matcha topped with strawberry cream"
+    },
+    {
+      "name": "Garden Salad",
+      "description": "Crisp mixed greens, fresh fruits and vegetables, tossed in a light vinaigrette for a refreshing and vibrant garden salad",
+      "price": "285",
+      "image": "featured-salad.webp",
+      "imageAlt": "Fork lifting mixed greens from the salad plate"
+    },
+    {
+      "name": "Blueberry Cheesecake",
+      "description": null,
+      "price": null,
+      "image": "featured-cheesecake.webp",
+      "imageAlt": "A fork dipping into blueberry-topped cheesecake"
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Drinks",
+      "sections": [
+        {
+          "name": "espresso based",
+          "sizes": [
+            "ICED / HOT · 12oz / 16oz"
+          ],
+          "groups": [
+            {
+              "heading": "CLASSICS",
+              "items": [
+                {
+                  "name": "Americano",
+                  "note": null,
+                  "description": "Simple and bold. Espresso + water. For the true coffee lover!",
+                  "price": "150 / 165"
+                },
+                {
+                  "name": "Pour Over",
+                  "note": null,
+                  "description": "When you just want to slow down and enjoy the subtle flavors of coffee.",
+                  "price": "- / -"
+                },
+                {
+                  "name": "Caffe Latte",
+                  "note": null,
+                  "description": "You loooove coffee, but want it a little more smooth and creamy.",
+                  "price": "180 / 195"
+                },
+                {
+                  "name": "Cappuccino",
+                  "note": null,
+                  "description": "Espresso, milk, and the thick foam that gives you that milk mustache.",
+                  "price": "180 / 195"
+                },
+                {
+                  "name": "Dark Mocha",
+                  "note": null,
+                  "description": "For those who can’t decide between coffee and chocolate.",
+                  "price": "195 / 210"
+                }
+              ]
+            },
+            {
+              "heading": "SIGNATURES",
+              "items": [
+                {
+                  "name": "Coco Americano",
+                  "note": null,
+                  "description": "A refreshing take on iced Americano: espresso + coconut water.",
+                  "price": "185 / 190"
+                },
+                {
+                  "name": "Spanish Oat Latte",
+                  "note": null,
+                  "description": "Your go-to comforting milky, malty coffee.",
+                  "price": "195 / 210"
+                },
+                {
+                  "name": "Salted Caramel Brûlée",
+                  "note": null,
+                  "description": "Our take on caramel macchiato, with a crispy, crackable top!",
+                  "price": "195 / 210"
+                },
+                {
+                  "name": "Maple Cinnamon Cappuccino",
+                  "note": null,
+                  "description": "Warm, a little spiced, cozy autumn feeling in your cup of coffee.",
+                  "price": "195 / 210"
+                },
+                {
+                  "name": "Ocean Mint Latte",
+                  "note": null,
+                  "description": "When coffee is life… even on a scorching hot day, this one’s for you.",
+                  "price": "195 / 210"
+                },
+                {
+                  "name": "Himalayan Salt Cream Latte",
+                  "note": null,
+                  "description": "Like a sea salt latte... but dusted with a pink Himalayan magic!",
+                  "price": "195 / 210"
+                },
+                {
+                  "name": "Biscoff Latte",
+                  "note": "(UPGRADE TO BISCOFF TIRAMISU)",
+                  "description": "Afternoon coffee and biscuits… that cozy merienda feeling in a cup!",
+                  "price": "205 / 220 · 240 upgrade"
+                },
+                {
+                  "name": "Black Sesame Cream Latte",
+                  "note": null,
+                  "description": "Curious to try something new… then suddenly it tastes nostalgic.",
+                  "price": "240 / 255"
+                },
+                {
+                  "name": "Roasted Almond Cream Latte",
+                  "note": null,
+                  "description": "Made with real almonds... finished with a crunchy almond topping.",
+                  "price": "240 / 255"
+                },
+                {
+                  "name": "Pistachio Cream Latte",
+                  "note": null,
+                  "description": "Curious about that VIRAL DUBAI... but still want your COFFEE!",
+                  "price": "250 / 265"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Espresso add-ons",
+          "sizes": [],
+          "groups": [
+            {
+              "heading": null,
+              "items": [
+                {
+                  "name": "Creamcheese Cloud",
+                  "note": null,
+                  "description": null,
+                  "price": "+40"
+                },
+                {
+                  "name": "Himalayan Salt Cream",
+                  "note": null,
+                  "description": null,
+                  "price": "+10"
+                },
+                {
+                  "name": "Coco Sugar Brûlée",
+                  "note": null,
+                  "description": null,
+                  "price": "+25"
+                },
+                {
+                  "name": "Sub Oatmilk",
+                  "note": null,
+                  "description": null,
+                  "price": "+30"
+                },
+                {
+                  "name": "Fresh Milk 100ml",
+                  "note": null,
+                  "description": null,
+                  "price": "+40"
+                },
+                {
+                  "name": "Oat Milk 100ml",
+                  "note": null,
+                  "description": null,
+                  "price": "+50"
+                },
+                {
+                  "name": "Coffee Jelly",
+                  "note": null,
+                  "description": null,
+                  "price": "+20"
+                },
+                {
+                  "name": "Espresso Double",
+                  "note": null,
+                  "description": null,
+                  "price": "+95"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "blossoms & fruits",
+          "sizes": [
+            "ICED / HOT · caffeine-free"
+          ],
+          "groups": [
+            {
+              "heading": null,
+              "items": [
+                {
+                  "name": "Fairytale",
+                  "note": null,
+                  "description": "Rose tea with lychee.",
+                  "price": "195"
+                },
+                {
+                  "name": "Dream",
+                  "note": null,
+                  "description": "Lavender tea with lychee.",
+                  "price": "195"
+                },
+                {
+                  "name": "Nostalgia",
+                  "note": null,
+                  "description": "Chamomile tea with green apple.",
+                  "price": "195"
+                },
+                {
+                  "name": "Summer",
+                  "note": null,
+                  "description": "Chamomile tea with mango, peach, and passionfruit",
+                  "price": "200"
+                },
+                {
+                  "name": "Tropical",
+                  "note": null,
+                  "description": "Jasmine tea with guava and fresh tropical fruits",
+                  "price": "200"
+                },
+                {
+                  "name": "Sunrise",
+                  "note": null,
+                  "description": "Jasmine Tea with passion fruit and citron",
+                  "price": "200"
+                },
+                {
+                  "name": "Sunset",
+                  "note": null,
+                  "description": "Hibiscus Tea with Peach and Berry",
+                  "price": "200"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "yakult refreshers",
+          "sizes": [],
+          "groups": [
+            {
+              "heading": null,
+              "items": [
+                {
+                  "name": "Zesty Citron Yakult",
+                  "note": null,
+                  "description": null,
+                  "price": "190"
+                },
+                {
+                  "name": "Strawberry-Guava Yakult",
+                  "note": null,
+                  "description": null,
+                  "price": "190"
+                },
+                {
+                  "name": "Mango Butterfly Yakult",
+                  "note": null,
+                  "description": null,
+                  "price": "190"
+                },
+                {
+                  "name": "Lychee Yakult",
+                  "note": null,
+                  "description": null,
+                  "price": "190"
+                },
+                {
+                  "name": "Green Apple Cucumber Yakult",
+                  "note": null,
+                  "description": null,
+                  "price": "190"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "pure & fresh",
+          "sizes": [],
+          "groups": [
+            {
+              "heading": null,
+              "items": [
+                {
+                  "name": "Cucumber Banana Smoothie",
+                  "note": null,
+                  "description": "Light and refreshing… hydrating and easy on the body.",
+                  "price": "180"
+                },
+                {
+                  "name": "Dark Chocolate Banana Oats Smoothie",
+                  "note": null,
+                  "description": "thick and filling, with natural energy to keep you going.",
+                  "price": "185"
+                },
+                {
+                  "name": "Banapple Yogurt Smoothie",
+                  "note": null,
+                  "description": "Naturally sweet, tangy, and creamy, and good for the gut.",
+                  "price": "190"
+                },
+                {
+                  "name": "Green Apple Yogurt Smoothie",
+                  "note": null,
+                  "description": "Crisp, tangy, and refreshing with a boost of probiotics.",
+                  "price": "195"
+                },
+                {
+                  "name": "Banana Matcha Smoothie",
+                  "note": null,
+                  "description": "Earthy with natural sweetness, calm energy, smooth and steady.",
+                  "price": "205"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "milkyway",
+          "sizes": [
+            "PRIMA / VERA"
+          ],
+          "groups": [
+            {
+              "heading": null,
+              "items": [
+                {
+                  "name": "Strawberry Stardust",
+                  "note": null,
+                  "description": "milk + strawberry cloud + granola + dried strawberries",
+                  "price": "185 / 195"
+                },
+                {
+                  "name": "Mango-Peach Sunburst",
+                  "note": null,
+                  "description": "milk + mango-peach cloud + granola + dried mangoes",
+                  "price": "185 / 195"
+                },
+                {
+                  "name": "Cookie Cluster",
+                  "note": null,
+                  "description": "milk + cookies and cream + crushed oreos",
+                  "price": "195 / 205"
+                },
+                {
+                  "name": "Ube Nebula",
+                  "note": null,
+                  "description": "milk + ube + rice crispies",
+                  "price": "200 / 210"
+                },
+                {
+                  "name": "Cosmic Cocoa",
+                  "note": null,
+                  "description": "milk + cocoa + chocolate cloud + crushed oreos",
+                  "price": "200 / 210"
+                },
+                {
+                  "name": "Butterscotch Blaze",
+                  "note": null,
+                  "description": "milk + butterscotch + crushed biscoff",
+                  "price": "275"
+                },
+                {
+                  "name": "Pistachio Flare",
+                  "note": "(VIRAL DUBAI)",
+                  "description": "milk + pistachio + chocolate + knafeh",
+                  "price": "275"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "milk tea",
+          "sizes": [
+            "ICED / HOT"
+          ],
+          "groups": [
+            {
+              "heading": null,
+              "items": [
+                {
+                  "name": "Spanish Oat Milk Tea",
+                  "note": null,
+                  "description": "Malty, creamy, and lightly sweet… smooth and comforting.",
+                  "price": "190 / 205"
+                },
+                {
+                  "name": "Caramel Milk Tea",
+                  "note": null,
+                  "description": "Caramelized and toasty… with a golden, crispy top!",
+                  "price": "190 / 205"
+                },
+                {
+                  "name": "Chocolate Milk Tea",
+                  "note": null,
+                  "description": "Pure cocoa meets freshly brewed milk tea… smooth and mellow.",
+                  "price": "195 / 210"
+                },
+                {
+                  "name": "Ube Milk Tea",
+                  "note": null,
+                  "description": "That classic Pinoy ube dessert… now in your milk tea.",
+                  "price": "195 / 210"
+                },
+                {
+                  "name": "Lotus Biscoff Milk Tea",
+                  "note": null,
+                  "description": "Warm, biscuit-y, and gently spiced.",
+                  "price": "210 / 225"
+                },
+                {
+                  "name": "Black Sesame Milk Tea",
+                  "note": null,
+                  "description": "Deep, nutty, and toasty… rich but balanced.",
+                  "price": "240 / 255"
+                },
+                {
+                  "name": "Almond Milk Tea",
+                  "note": null,
+                  "description": "Deep, nutty, and toasty… rich but balanced.",
+                  "price": "240 / 255"
+                },
+                {
+                  "name": "Pistachio Milk Tea",
+                  "note": null,
+                  "description": "Deep, nutty, and toasty… rich but balanced.",
+                  "price": "250 / 265"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "specialties",
+          "sizes": [],
+          "groups": [
+            {
+              "heading": null,
+              "items": [
+                {
+                  "name": "Tsokolate de Batirol",
+                  "note": "(LOW CAFFEINE)",
+                  "description": "Traditional Filipino hot chocolate, hand-whisked the old way.",
+                  "price": "275"
+                },
+                {
+                  "name": "Hojicha",
+                  "note": "(VERY LOW CAFFEINE)",
+                  "description": "Cinnamon, rice and everything nice... like a warm hug in a cup.",
+                  "price": "255"
+                },
+                {
+                  "name": "Campfire Chocolate",
+                  "note": null,
+                  "description": "Classic chocolate with torched mallows. Like s’mores by the fire.",
+                  "price": "195"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "specialty matcha",
+          "sizes": [
+            "ICED / HOT · 12oz · Totally plant-based, totally green!"
+          ],
+          "groups": [
+            {
+              "heading": null,
+              "items": [
+                {
+                  "name": "Matcha Vera (classic)",
+                  "note": null,
+                  "description": "Our signature matcha, smooth, earthy, and perfectly balanced. The Vera way.",
+                  "price": "235"
+                },
+                {
+                  "name": "Matcha Caramel Brûlée",
+                  "note": null,
+                  "description": "Matcha latte with caramelized, crispy, and golden top!",
+                  "price": "240"
+                },
+                {
+                  "name": "Matcha Strawberry Cream",
+                  "note": null,
+                  "description": "Fresh, creamy, and perfectly paired, a match made in Vera.",
+                  "price": "245"
+                },
+                {
+                  "name": "Matcha Ube Cream",
+                  "note": "(UPGRADE TO UBE-CHEESE)",
+                  "description": "Bold and unique. Creamy ube, matcha, and a hint of cheesy goodness.",
+                  "price": "245 · 275 upgrade"
+                },
+                {
+                  "name": "Matcha Biscoff Cream",
+                  "note": "(UPGRADE TO BISCOFF TIRAMISU)",
+                  "description": "Earthy matcha meets spiced and creamy Biscoff, warm, cozy, like chai and biscuits in a cup.",
+                  "price": "255 · 290 upgrade"
+                },
+                {
+                  "name": "Matcha Black Sesame Cloud",
+                  "note": null,
+                  "description": "Earthy matcha, nutty black sesame, rich, toasty, peanut-buttery.",
+                  "price": "290"
+                },
+                {
+                  "name": "Matcha Almond Cloud",
+                  "note": null,
+                  "description": "Earthy matcha, roasted Almond, rich, toasty, nutty, crunchy.",
+                  "price": "290"
+                },
+                {
+                  "name": "Matcha Pistachio Knafeh",
+                  "note": null,
+                  "description": "Curious about that viral Dubai, but you’re a matcha lover? This one’s for you.",
+                  "price": "325"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Matcha add-ons",
+          "sizes": [],
+          "groups": [
+            {
+              "heading": null,
+              "items": [
+                {
+                  "name": "Creamcheese Cloud",
+                  "note": null,
+                  "description": null,
+                  "price": "+40"
+                },
+                {
+                  "name": "Himalayan Salt Cream",
+                  "note": null,
+                  "description": null,
+                  "price": "+10"
+                },
+                {
+                  "name": "Coco Cloud",
+                  "note": null,
+                  "description": null,
+                  "price": "+25"
+                },
+                {
+                  "name": "Chia Seeds",
+                  "note": null,
+                  "description": null,
+                  "price": "+10"
+                },
+                {
+                  "name": "Rice Crispies",
+                  "note": null,
+                  "description": null,
+                  "price": "+10"
+                },
+                {
+                  "name": "Coffee Jelly",
+                  "note": null,
+                  "description": null,
+                  "price": "+20"
+                },
+                {
+                  "name": "2g Ceremonial Matcha",
+                  "note": null,
+                  "description": null,
+                  "price": "+40"
+                },
+                {
+                  "name": "Coco Sugar Brûlée",
+                  "note": null,
+                  "description": null,
+                  "price": "+10"
+                },
+                {
+                  "name": "Granola",
+                  "note": null,
+                  "description": null,
+                  "price": "+15"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Food",
+      "sections": [
+        {
+          "name": "snacks",
+          "sizes": [],
+          "groups": [
+            {
+              "heading": null,
+              "items": [
+                {
+                  "name": "French Fries",
+                  "note": null,
+                  "description": "Plain BBQ Sour Cream Cheese",
+                  "price": "160"
+                },
+                {
+                  "name": "Nachos Overload",
+                  "note": null,
+                  "description": "Tortilla chips topped with melted cheese, seasoned beef, fresh tomatoes, onions and cucumber. Perfect for sharing",
+                  "price": "295"
+                },
+                {
+                  "name": "Chicks & Fries",
+                  "note": null,
+                  "description": "Tender chicken fillet seasoned with flavorful herbs and spices, fried until golden and crispy. Served with golden fries",
+                  "price": "345"
+                },
+                {
+                  "name": "Fish & Fries",
+                  "note": null,
+                  "description": "Fish fillet lightly seasoned and fried until golden and crispy. Served with golden fries",
+                  "price": "345"
+                },
+                {
+                  "name": "Clubhouse",
+                  "note": "(plant based/meat based)",
+                  "description": "a hearty delight, packed with layers of ham, egg, cheese, fresh vegetables, and more. Served with a side of crispy nachos!",
+                  "price": "295"
+                },
+                {
+                  "name": "Snack Platter",
+                  "note": null,
+                  "description": "Tender chicken and flaky fish fillets, seasoned and fried until golden and crispy. Served with golden fries for the perfect combination of juicy, crunchy, and savory bites.",
+                  "price": "540"
+                },
+                {
+                  "name": "Gua Pao",
+                  "note": "(plant based)",
+                  "description": "Fluffy steamed bao layered with a tender plant-based patty, crisp lettuce, and a savory house sauce. A light yet satisfying handheld favorite packed with flavor.",
+                  "price": "220"
+                },
+                {
+                  "name": "Time Bomb",
+                  "note": "(plant based)",
+                  "description": "Mild green chilies filled with a rich plant-based cheese and vegetable mixture, coated in crispy breadcrumbs, and fried until golden. Crunchy on the outside, creamy with a gentle kick inside.",
+                  "price": "270"
+                },
+                {
+                  "name": "Sagada Yogurt",
+                  "note": null,
+                  "description": "Creamy yogurt made in Sagada, topped with a colorful selection of fresh tropical fruits. Smooth and naturally tangy, balanced with the refreshing sweetness of ripe fruits for a light, wholesome, and satisfying treat.",
+                  "price": "270"
+                },
+                {
+                  "name": "Fish Lumpia",
+                  "note": null,
+                  "description": "Crispy fried spring rolls stuffed with flavorful milkfish, mixed vegetables, and aromatic spices, served with a tangy dipping sauce on the side.",
+                  "price": "190"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "salad",
+          "sizes": [],
+          "groups": [
+            {
+              "heading": null,
+              "items": [
+                {
+                  "name": "Garden Salad",
+                  "note": null,
+                  "description": "Crisp mixed greens, fresh fruits and vegetables, tossed in a light vinaigrette for a refreshing and vibrant garden salad",
+                  "price": "285"
+                },
+                {
+                  "name": "Fresh Spring Roll",
+                  "note": null,
+                  "description": "Fresh fruits and vegetables, vermicelli noodles, cheese, and kani wrapped in rice paper. Served with a nutty savory dipping sauce.",
+                  "price": "285"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "rice meal",
+          "sizes": [
+            "Full Meal : Dish + Rice + Egg + Salad",
+            "Balanced Meal : Dish + Egg + More Salad",
+            "Light Meal : Dish + Garden Salad"
+          ],
+          "groups": [
+            {
+              "heading": null,
+              "items": [
+                {
+                  "name": "Roasted Chicken",
+                  "note": null,
+                  "description": "Herb-marinated leg quarter, vegetable salad, garlic rice, and a sunny-side-up egg. · Chimichurri Lemon Pepper Spicy Classic",
+                  "price": "335"
+                },
+                {
+                  "name": "Chicken & Rice Only",
+                  "note": null,
+                  "description": null,
+                  "price": "255"
+                },
+                {
+                  "name": "BBQ Pork Chop",
+                  "note": null,
+                  "description": "Marinated pork, vegetable salad, steamed rice, and sunny-side-up egg.",
+                  "price": "335"
+                },
+                {
+                  "name": "Bbq Pork & Rice Only",
+                  "note": null,
+                  "description": null,
+                  "price": "255"
+                },
+                {
+                  "name": "Buttered Shrimp",
+                  "note": null,
+                  "description": "Cooked in rich butter and garlic sauce for that perfect savory taste and a sunny side up egg.",
+                  "price": "345"
+                },
+                {
+                  "name": "Shrimp & Rice Only",
+                  "note": null,
+                  "description": null,
+                  "price": "265"
+                },
+                {
+                  "name": "Beef Salpicao",
+                  "note": null,
+                  "description": "Beef cubes sauteed in garlic and savory sauce for a rich, flavorful and satisying meal",
+                  "price": "345"
+                },
+                {
+                  "name": "Beef & Rice Only",
+                  "note": null,
+                  "description": null,
+                  "price": "265"
+                },
+                {
+                  "name": "Fish Lumpia",
+                  "note": null,
+                  "description": "Crispy fried spring rolls stuffed with flavorful milkfish, mixed vegetables, and aromatic spices.",
+                  "price": "285"
+                },
+                {
+                  "name": "Lumpia & Rice Only",
+                  "note": null,
+                  "description": null,
+                  "price": "205"
+                },
+                {
+                  "name": "Baked Bangus Belly",
+                  "note": null,
+                  "description": "House-blend marinated bangus belly baked to perfection, delivering a rich, savory flavor with every tender, flaky bite.",
+                  "price": "335"
+                },
+                {
+                  "name": "Bangus & Rice Only",
+                  "note": null,
+                  "description": null,
+                  "price": "255"
+                },
+                {
+                  "name": "Baked Cream Dory",
+                  "note": null,
+                  "description": "Tender fish fillet baked to perfection in a rich creamy cheese sauce for smooth and savory flavor",
+                  "price": "335"
+                },
+                {
+                  "name": "Cream Dory & Rice Only",
+                  "note": null,
+                  "description": null,
+                  "price": "255"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "plant based meal",
+          "sizes": [],
+          "groups": [
+            {
+              "heading": null,
+              "items": [
+                {
+                  "name": "Tofu Sisig",
+                  "note": null,
+                  "description": "Golden crispy tofu tossed with chili, and a rich savory sisig sauce. Finished with fresh calamansi for a bold, tangy, and satisfying plant-based twist.",
+                  "price": "280"
+                },
+                {
+                  "name": "King Oyster Mushroom Basil",
+                  "note": null,
+                  "description": "Meaty king oyster mushrooms sautéed with fresh basil, and a rich savory sauce. A fragrant, satisfying dish with the perfect balance of umami and spice.",
+                  "price": "280"
+                },
+                {
+                  "name": "Sweet & Sour",
+                  "note": "(Veggie meatballs)",
+                  "description": "Tender vegetarian meatballs coated in a tangy sweet and sour sauce with colorful bell peppers and juicy pineapple. A perfect balance of sweet, savory, and zesty flavors in every bite.",
+                  "price": "280"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "pasta",
+          "sizes": [],
+          "groups": [
+            {
+              "heading": null,
+              "items": [
+                {
+                  "name": "Bolognese",
+                  "note": null,
+                  "description": "Slow-cooked meat sauce, al dente pasta, sausage, bread and grated Parmesan. A comforting classic!",
+                  "price": "285"
+                },
+                {
+                  "name": "Bolognese + Roasted Chicken",
+                  "note": null,
+                  "description": null,
+                  "price": "510"
+                },
+                {
+                  "name": "Bolognese + Lumpia",
+                  "note": null,
+                  "description": null,
+                  "price": "460"
+                },
+                {
+                  "name": "Mushroom Carbonara",
+                  "note": null,
+                  "description": "Creamy pasta with crispy bacon, Parmesan cheese, sautéed mushrooms, and a hint of black pepper, finished with a rich, velvety cream sauce.",
+                  "price": "275"
+                },
+                {
+                  "name": "Carbonara + Roasted Chicken",
+                  "note": null,
+                  "description": null,
+                  "price": "500"
+                },
+                {
+                  "name": "Carbonara + Lumpia",
+                  "note": null,
+                  "description": null,
+                  "price": "450"
+                },
+                {
+                  "name": "Tuna Pesto",
+                  "note": null,
+                  "description": "Succulent tuna, fresh basil, walnuts, bread and al dente pasta. A delightful, flavorful fusion!",
+                  "price": "275"
+                },
+                {
+                  "name": "Tuna Pesto + Roasted Chicken",
+                  "note": null,
+                  "description": null,
+                  "price": "500"
+                },
+                {
+                  "name": "Tuna Pesto + Lumpia",
+                  "note": null,
+                  "description": null,
+                  "price": "450"
+                },
+                {
+                  "name": "Aglio e olio",
+                  "note": null,
+                  "description": "Garlic, olive oil, chili flakes, and perfectly al dente pasta. A simple Italian classic bursting with bold flavor!",
+                  "price": "265"
+                },
+                {
+                  "name": "Aglio Pasta + Roasted Chicken",
+                  "note": null,
+                  "description": null,
+                  "price": "490"
+                },
+                {
+                  "name": "Aglio Pasta+ Lumpia",
+                  "note": null,
+                  "description": null,
+                  "price": "440"
+                },
+                {
+                  "name": "Aligue Pasta",
+                  "note": null,
+                  "description": "Al dente pasta tossed in a rich, savory sauce made from crab fat, garlic, and a touch of chili. Finished with a squeeze of fresh calamansi and topped with a sprinkle of herbs for a vibrant, flavorful kick.",
+                  "price": "295"
+                },
+                {
+                  "name": "Aligue Pasta + Roasted Chicken",
+                  "note": null,
+                  "description": null,
+                  "price": "520"
+                },
+                {
+                  "name": "Aligue Pasta+ Lumpia",
+                  "note": null,
+                  "description": null,
+                  "price": "470"
+                },
+                {
+                  "name": "Black Truffle Pasta",
+                  "note": null,
+                  "description": "Freshly cooked pasta tossed in a delicate sauce infused with earthy black truffles. Finished with a touch of Parmesan cheese and a hint of garlic. Served with a sprinkle of fresh herbs for a burst of flavor.",
+                  "price": "295"
+                },
+                {
+                  "name": "Truffle Pasta + Roasted Chicken",
+                  "note": null,
+                  "description": null,
+                  "price": "520"
+                },
+                {
+                  "name": "Truffle Pasta+ Lumpia",
+                  "note": null,
+                  "description": null,
+                  "price": "470"
+                },
+                {
+                  "name": "Palabok",
+                  "note": "(plant based)",
+                  "description": "Tender rice noodles smothered in a rich, savory vegetarian sauce crafted from mushrooms and natural spices.",
+                  "price": "295"
+                },
+                {
+                  "name": "Pesto Pasta",
+                  "note": null,
+                  "description": "Fresh basil, Parmesan, garlic, olive oil, toasted nuts, and al dente pasta. A vibrant, rich, and irresistibly flavorful classic!",
+                  "price": "295"
+                },
+                {
+                  "name": "Pesto + Roasted Chicken",
+                  "note": null,
+                  "description": null,
+                  "price": "520"
+                },
+                {
+                  "name": "Pesto + Lumpia",
+                  "note": null,
+                  "description": null,
+                  "price": "470"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
