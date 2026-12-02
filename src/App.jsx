@@ -9,6 +9,7 @@ import FullMenu from './components/FullMenu.jsx';
 import VisitUs from './components/VisitUs.jsx';
 import SiteFooter from './components/SiteFooter.jsx';
 import AmbientSound from './components/AmbientSound.jsx';
+import CustomCursor from './components/CustomCursor.jsx';
 
 const hasSeenIntro = () => {
   try {
@@ -51,6 +52,7 @@ export default function App() {
         </main>
         <SiteFooter />
         <AmbientSound />
+        <CustomCursor />
       </div>
     </>
   );
