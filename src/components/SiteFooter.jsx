@@ -43,6 +43,7 @@ export default function SiteFooter() {
           ))}
         </div>
 
+        <address className="footer__address">{cafe.address}</address>
         <small>© {year} {cafe.name}</small>
       </div>
     </footer>

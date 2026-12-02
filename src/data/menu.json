@@ -28,9 +28,6 @@
       "sections": [
         {
           "name": "espresso based",
-          "sizes": [
-            "ICED / HOT · 12oz / 16oz"
-          ],
           "groups": [
             {
               "heading": "CLASSICS",
@@ -65,6 +62,10 @@
                   "description": "For those who can’t decide between coffee and chocolate.",
                   "price": "195 / 210"
                 }
+              ],
+              "sizes": [
+                "ICED / HOT",
+                "12oz / 16oz"
               ]
             },
             {
@@ -130,12 +131,19 @@
                   "description": "Curious about that VIRAL DUBAI... but still want your COFFEE!",
                   "price": "250 / 265"
                 }
+              ],
+              "sizes": [
+                "ICED / HOT / UPSIZE",
+                "12oz / 16oz / 12oz (upgrade)"
               ]
             }
+          ],
+          "blurb": [
+            "A premium, carefully crafted espresso experience… for those who love it classic, and those who love to explore."
           ]
         },
         {
-          "name": "Espresso add-ons",
+          "name": "Add-Ons",
           "sizes": [],
           "groups": [
             {
@@ -196,7 +204,7 @@
         {
           "name": "blossoms & fruits",
           "sizes": [
-            "ICED / HOT · caffeine-free"
+            "ICED / HOT"
           ],
           "groups": [
             {
@@ -246,6 +254,9 @@
                 }
               ]
             }
+          ],
+          "blurb": [
+            "A selection of organic, caffeine-free loose flower teas blended with fruit flavors, crafted for a balance of wellness and indulgence. Discover your perfect cup of tea."
           ]
         },
         {
@@ -287,6 +298,9 @@
                 }
               ]
             }
+          ],
+          "blurb": [
+            "Fresh, natural, and real."
           ]
         },
         {
@@ -328,12 +342,16 @@
                 }
               ]
             }
+          ],
+          "blurb": [
+            "Made from 100% fruits.",
+            "No added sugar, no syrups."
           ]
         },
         {
           "name": "milkyway",
           "sizes": [
-            "PRIMA / VERA"
+            "PRIMA VERA"
           ],
           "groups": [
             {
@@ -383,6 +401,10 @@
                 }
               ]
             }
+          ],
+          "blurb": [
+            "MILKY. CREAMY. CRUNCHY.",
+            "Milk-based dreamy iced sips."
           ]
         },
         {
@@ -444,6 +466,10 @@
                 }
               ]
             }
+          ],
+          "blurb": [
+            "Enjoy it iced… but warm hits different!",
+            "Freshly brewed premium Ceylon tea + fresh milk. Made to order, no powders, no shorcuts."
           ]
         },
         {
@@ -451,7 +477,7 @@
           "sizes": [],
           "groups": [
             {
-              "heading": null,
+              "heading": "LOW OR NO CAFFEINE",
               "items": [
                 {
                   "name": "Tsokolate de Batirol",
@@ -478,7 +504,9 @@
         {
           "name": "specialty matcha",
           "sizes": [
-            "ICED / HOT · 12oz · Totally plant-based, totally green!"
+            "ICED / HOT",
+            "12oz",
+            "UPGRADE"
           ],
           "groups": [
             {
@@ -534,10 +562,14 @@
                 }
               ]
             }
+          ],
+          "blurb": [
+            "Pure, high-grade ceremonial matcha. We use oat milk by default.",
+            "Totally plant-based, totally green!"
           ]
         },
         {
-          "name": "Matcha add-ons",
+          "name": "Add-Ons",
           "sizes": [],
           "groups": [
             {
@@ -714,7 +746,7 @@
                 {
                   "name": "Roasted Chicken",
                   "note": null,
-                  "description": "Herb-marinated leg quarter, vegetable salad, garlic rice, and a sunny-side-up egg. · Chimichurri Lemon Pepper Spicy Classic",
+                  "description": "Herb-marinated leg quarter, vegetable salad, garlic rice, and a sunny-side-up egg. Chimichurri Lemon Pepper Spicy Classic",
                   "price": "335"
                 },
                 {
@@ -973,5 +1005,92 @@
         }
       ]
     }
-  ]
+  ],
+  "orderingGuide": {
+    "title": "NOT SURE WHAT TO ORDER?",
+    "intro": "Don't worry... let's find your cup.",
+    "prompts": [
+      {
+        "quote": "“Wake me up, please!”",
+        "label": "COFFEE OR MATCHA",
+        "description": "Our premium coffee blend and 100% pure ceremonial-grade matcha are crafted to awaken your senses, rich, bold, and made to keep you going!",
+        "columns": [
+          {
+            "heading": "Popular Choices",
+            "items": [
+              "SPANISH OAT LATTE",
+              "SALTED CARAMEL BRÛLÉE",
+              "BISCOFF LATTE",
+              "STRAWBERRY MATCHA",
+              "MATCHA VERA"
+            ]
+          },
+          {
+            "heading": "Something Different",
+            "items": [
+              "ROASTED ALMOND LATTE",
+              "HIMALAYAN SALT LATTE",
+              "OCEAN MINT LATTE",
+              "MATCHA PISTACHIO",
+              "MATCHA CARAMEL BRÛLÉE"
+            ]
+          }
+        ]
+      },
+      {
+        "quote": "“I'm here to slow down.”",
+        "label": "BLOSSOMS & FRUITS TEA, BATIROL, AND HOT MILK TEA",
+        "description": "Enjoy our Hot Flower Fruit Teas, served in a glass teapot over a gentle candle warmer, or our Tsokolate de Batirol, prepared and served the traditional Filipino way. You can also cozy up with our comforting Hot Milk Tea, a warm, nostalgic treat that's surprisingly hard to find.",
+        "columns": [
+          {
+            "heading": "Top Picks",
+            "items": [
+              "FAIRYTALE (ROSE TEA WITH LYCHEE)",
+              "TSOKOLATE DE BATIROL",
+              "COCOA MILK TEA"
+            ]
+          }
+        ]
+      },
+      {
+        "quote": "“I'm craving something fresh.”",
+        "label": "PURE & FRESH AND YAKULT REFRESHERS",
+        "description": "Our Pure & Fresh collection is made with 100% real fruits, no artificial flavorings, and no added sugar. Or brighten your day with our Yakult Refreshers, packed with probiotics and a refreshing tang.",
+        "columns": [
+          {
+            "heading": "Top Picks",
+            "items": [
+              "BANAPPLE YOGURT",
+              "CHOCO BANANA OATS",
+              "GREEN APPLE CUCUMBER YAKULT",
+              "ZESTY CITRON YAKULT"
+            ]
+          }
+        ]
+      },
+      {
+        "quote": "“I deserve a little treat.”",
+        "label": "MILKYWAY",
+        "description": "Creamy, comforting, and delightfully indulgent. Our Milkyway collection is made for those sweet little cravings, no caffeine required.",
+        "columns": [
+          {
+            "heading": "Popular Choices",
+            "items": [
+              "STRAWBERRY STARDUST",
+              "COSMIC COCOA",
+              "COOKIE CLUSTER"
+            ]
+          },
+          {
+            "heading": "Something Different",
+            "items": [
+              "BUTTERSCOTCH BLAZE",
+              "PISTACHIO FLARE",
+              "UBE NEBULA"
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

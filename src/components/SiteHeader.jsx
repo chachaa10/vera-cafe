@@ -2,8 +2,9 @@ import { useEffect, useState } from 'react';
 import { cafe, imageUrl } from '../data/site.js';
 
 const links = [
-  { href: '#menu', label: 'Menu' },
+  { href: '#about', label: 'About' },
   { href: '#gallery', label: 'Gallery' },
+  { href: '#menu', label: 'Menu' },
   { href: '#visit', label: 'Visit Us' },
 ];
 

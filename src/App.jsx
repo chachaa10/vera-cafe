@@ -2,10 +2,10 @@ import { useCallback, useState } from 'react';
 import LoadingScreen, { INTRO_KEY } from './components/LoadingScreen.jsx';
 import SiteHeader from './components/SiteHeader.jsx';
 import Hero from './components/Hero.jsx';
-import FeaturedMenu from './components/FeaturedMenu.jsx';
-import FullMenu from './components/FullMenu.jsx';
 import About from './components/About.jsx';
 import Gallery from './components/Gallery.jsx';
+import FeaturedMenu from './components/FeaturedMenu.jsx';
+import FullMenu from './components/FullMenu.jsx';
 import VisitUs from './components/VisitUs.jsx';
 import SiteFooter from './components/SiteFooter.jsx';
 
@@ -42,10 +42,10 @@ export default function App() {
         <SiteHeader />
         <main>
           <Hero />
-          <FeaturedMenu />
-          <FullMenu />
           <About />
           <Gallery />
+          <FeaturedMenu />
+          <FullMenu />
           <VisitUs />
         </main>
         <SiteFooter />

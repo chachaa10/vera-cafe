@@ -1,5 +1,5 @@
 import useReveal from '../hooks/useReveal.js';
-import { aboutPhoto } from '../data/site.js';
+import { aboutPhoto, cafe } from '../data/site.js';
 
 export default function About() {
   const revealRef = useReveal();
@@ -13,9 +13,11 @@ export default function About() {
             Inside Vera
           </p>
           <h2 id="about-title">A seat by the fire</h2>
-          <p>
-            The room has teal walls, wooden tables, and a fireplace. Shelves hold small figures.
-          </p>
+          <div className="about__copy-text">
+            {cafe.description.map((line) => (
+              <p key={line}>{line}</p>
+            ))}
+          </div>
         </div>
         <div className="about__photo">
           <img src={aboutPhoto.src} alt={aboutPhoto.alt} loading="lazy" />
