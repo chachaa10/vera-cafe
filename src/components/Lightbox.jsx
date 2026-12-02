@@ -1,52 +1,65 @@
 import { useEffect, useRef } from 'react';
 
 export default function Lightbox({ photos, index, onClose, onNavigate }) {
-  const dialogRef = useRef(null);
+  const panelRef = useRef(null);
+  const closeRef = useRef(onClose);
+  const navigateRef = useRef(onNavigate);
+
+  closeRef.current = onClose;
+  navigateRef.current = onNavigate;
 
   useEffect(() => {
-    const dialog = dialogRef.current;
-    if (dialog && !dialog.open) dialog.showModal();
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    panelRef.current?.focus();
+
+    const onKeyDown = (event) => {
+      if (event.key === 'Escape') closeRef.current();
+      if (event.key === 'ArrowRight') navigateRef.current(1);
+      if (event.key === 'ArrowLeft') navigateRef.current(-1);
+    };
+
+    document.addEventListener('keydown', onKeyDown);
+
     return () => {
-      if (dialog?.open) dialog.close();
+      document.removeEventListener('keydown', onKeyDown);
+      document.body.style.overflow = previousOverflow;
     };
   }, []);
-
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    const handleKeyDown = (event) => {
-      if (event.key === 'ArrowRight') onNavigate(1);
-      if (event.key === 'ArrowLeft') onNavigate(-1);
-    };
-    dialog?.addEventListener('keydown', handleKeyDown);
-    return () => dialog?.removeEventListener('keydown', handleKeyDown);
-  }, [onNavigate]);
 
   const photo = photos[index];
 
   return (
-    <dialog
-      className="lightbox"
-      ref={dialogRef}
-      aria-label="Enlarged cafe photo"
+    <div
+      className="lightbox-overlay"
       onClick={(event) => {
-        if (event.target === dialogRef.current) onClose();
+        if (event.target === event.currentTarget) closeRef.current();
       }}
     >
-      <img src={photo.src} alt={photo.alt} />
-      <div className="lightbox__bar">
-        <span className="lightbox__caption">{photo.alt}</span>
-        <div className="lightbox__actions">
-          <button type="button" aria-label="Previous photo" onClick={() => onNavigate(-1)}>
-            ←
-          </button>
-          <button type="button" aria-label="Next photo" onClick={() => onNavigate(1)}>
-            →
-          </button>
-          <button type="button" className="lightbox__close" onClick={onClose} autoFocus>
-            Close
-          </button>
+      <div
+        className="lightbox"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Enlarged cafe photo"
+        tabIndex={-1}
+        ref={panelRef}
+      >
+        <img src={photo.src} alt={photo.alt} />
+        <div className="lightbox__bar">
+          <span className="lightbox__caption">{photo.alt}</span>
+          <div className="lightbox__actions">
+            <button type="button" aria-label="Previous photo" onClick={() => navigateRef.current(-1)}>
+              ←
+            </button>
+            <button type="button" aria-label="Next photo" onClick={() => navigateRef.current(1)}>
+              →
+            </button>
+            <button type="button" className="lightbox__close" onClick={() => closeRef.current()} autoFocus>
+              Close
+            </button>
+          </div>
         </div>
       </div>
-    </dialog>
+    </div>
   );
 }
