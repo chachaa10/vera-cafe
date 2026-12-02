@@ -57,6 +57,72 @@ function createField(THREE, host) {
 
   scene.add(new THREE.Points(geometry, material));
 
+  const leafCount = isSmallScreen ? 3 : 7;
+  const leafGeometry = new THREE.BufferGeometry();
+  leafGeometry.setAttribute(
+    'position',
+    new THREE.BufferAttribute(
+      new Float32Array([
+        0, 0, 0,
+        0, 0.26, 0,
+        0.09, 0.16, 0,
+        0.13, 0, 0,
+        0.09, -0.16, 0,
+        0, -0.26, 0,
+        -0.09, -0.16, 0,
+        -0.13, 0, 0,
+        -0.09, 0.16, 0,
+      ]),
+      3,
+    ),
+  );
+  leafGeometry.setIndex([
+    0, 1, 2,
+    0, 2, 3,
+    0, 3, 4,
+    0, 4, 5,
+    0, 5, 6,
+    0, 6, 7,
+    0, 7, 8,
+    0, 8, 1,
+  ]);
+
+  const leafMaterials = [
+    new THREE.MeshBasicMaterial({
+      color: 0xd8b87e,
+      transparent: true,
+      opacity: isSmallScreen ? 0.14 : 0.18,
+      side: THREE.DoubleSide,
+      depthWrite: false,
+    }),
+    new THREE.MeshBasicMaterial({
+      color: 0xefe0bd,
+      transparent: true,
+      opacity: isSmallScreen ? 0.1 : 0.13,
+      side: THREE.DoubleSide,
+      depthWrite: false,
+    }),
+  ];
+
+  const leaves = Array.from({ length: leafCount }, (_, i) => {
+    const mesh = new THREE.Mesh(leafGeometry, leafMaterials[i % leafMaterials.length]);
+    mesh.position.set(
+      (Math.random() - 0.5) * 8,
+      (Math.random() - 0.5) * 5,
+      -0.4 + Math.random() * 1.2,
+    );
+    mesh.scale.setScalar(0.7 + Math.random() * 0.5);
+    mesh.rotation.z = Math.random() * Math.PI * 2;
+    scene.add(mesh);
+    return {
+      mesh,
+      fall: 0.00012 + Math.random() * 0.00016,
+      sway: 0.00016 + Math.random() * 0.00012,
+      phase: Math.random() * Math.PI * 2,
+      spin: (Math.random() - 0.5) * 0.00028,
+    };
+  });
+
   const resize = () => {
     const rect = host.getBoundingClientRect();
     const width = Math.max(1, rect.width);
@@ -96,6 +162,21 @@ function createField(THREE, host) {
       }
 
       attribute.needsUpdate = true;
+
+      for (const leaf of leaves) {
+        leaf.mesh.position.y -= leaf.fall * delta;
+        if (leaf.mesh.position.y < -2.7) {
+          leaf.mesh.position.y = 2.7;
+          leaf.mesh.position.x = (Math.random() - 0.5) * 8;
+        }
+
+        leaf.mesh.position.x += Math.sin(elapsed * 0.35 + leaf.phase) * leaf.sway * delta;
+        if (leaf.mesh.position.x > 4.5) leaf.mesh.position.x = -4.5;
+        if (leaf.mesh.position.x < -4.5) leaf.mesh.position.x = 4.5;
+
+        leaf.mesh.rotation.z += leaf.spin * delta;
+        leaf.mesh.rotation.y = Math.sin(elapsed * 0.5 + leaf.phase) * 0.65;
+      }
     }
 
     renderer.render(scene, camera);
@@ -109,6 +190,8 @@ function createField(THREE, host) {
     resizeObserver.disconnect();
     geometry.dispose();
     material.dispose();
+    leafGeometry.dispose();
+    leafMaterials.forEach((leafMaterial) => leafMaterial.dispose());
     texture.dispose();
     renderer.dispose();
     renderer.domElement.remove();
