@@ -44,9 +44,6 @@ export default function SiteFooter() {
         </div>
 
         <address className="footer__address">{cafe.address}</address>
-        <small className="music-credit">
-          音楽：<a href="https://musekinote.com" target="_blank" rel="noreferrer">ムセキノオト</a>
-        </small>
         <small>© {year} {cafe.name}</small>
       </div>
     </footer>

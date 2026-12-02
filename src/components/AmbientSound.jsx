@@ -1,16 +1,16 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { ambienceUrl } from '../data/site.js';
+import { backgroundMusic } from '../data/site.js';
 
-const TARGET_VOLUME = 0.28;
+const TARGET_VOLUME = 0.35;
 
 export default function AmbientSound() {
   const audioRef = useRef(null);
   const runRef = useRef(0);
   const playingRef = useRef(false);
   const [enabled, setEnabled] = useState(false);
+  const [trackIndex, setTrackIndex] = useState(0);
 
-  const start = useCallback(async () => {
-    if (playingRef.current) return;
+  const play = useCallback(async () => {
     const audio = audioRef.current;
     if (!audio) return;
 
@@ -30,6 +30,11 @@ export default function AmbientSound() {
     }
   }, []);
 
+  const start = useCallback(() => {
+    if (playingRef.current) return;
+    play();
+  }, [play]);
+
   const stop = useCallback(() => {
     const audio = audioRef.current;
     if (!audio) return;
@@ -38,8 +43,22 @@ export default function AmbientSound() {
     playingRef.current = false;
     setEnabled(false);
     audio.pause();
-    audio.volume = 0;
   }, []);
+
+  const advanceTrack = useCallback(() => {
+    if (!playingRef.current) return;
+    setTrackIndex((current) => (current + 1) % backgroundMusic.length);
+  }, []);
+
+  useEffect(() => {
+    const audio = audioRef.current;
+    if (!audio || !playingRef.current) return;
+
+    audio.load();
+    audio.currentTime = 0;
+    audio.volume = TARGET_VOLUME;
+    play();
+  }, [trackIndex, play]);
 
   useEffect(() => {
     const arm = (event) => {
@@ -51,7 +70,7 @@ export default function AmbientSound() {
       const audio = audioRef.current;
       if (!audio || !playingRef.current) return;
       if (document.hidden) audio.pause();
-      else audio.play().catch(() => {});
+      else play();
     };
 
     window.addEventListener('pointerdown', arm, { once: true });
@@ -65,7 +84,7 @@ export default function AmbientSound() {
       window.removeEventListener('touchstart', arm);
       document.removeEventListener('visibilitychange', onVisibility);
     };
-  }, [start]);
+  }, [start, play]);
 
   useEffect(
     () => () => {
@@ -76,7 +95,12 @@ export default function AmbientSound() {
 
   return (
     <>
-      <audio ref={audioRef} src={ambienceUrl} loop preload="none" />
+      <audio
+        ref={audioRef}
+        src={backgroundMusic[trackIndex]}
+        preload="none"
+        onEnded={advanceTrack}
+      />
       <button
         className={`sound-toggle${enabled ? ' is-on' : ''}`}
         type="button"

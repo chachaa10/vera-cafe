@@ -2,7 +2,11 @@ import menuData from './menu.json';
 
 export const imageUrl = (name) => `${import.meta.env.BASE_URL}images/${name}`;
 
-export const ambienceUrl = `${import.meta.env.BASE_URL}audio/ghibli-inspired-piano.mp3`;
+export const backgroundMusic = [
+  `${import.meta.env.BASE_URL}audio/ghibli-inspired-piano.mp3`,
+  `${import.meta.env.BASE_URL}audio/this-summer.mp3`,
+  `${import.meta.env.BASE_URL}audio/relief.mp3`,
+];
 
 const address = '1308, 1312 Gelinos St, Santa Cruz, Manila, 1008 Metro Manila';
 

@@ -1707,12 +1707,6 @@ body.has-velocity-cursor select {
   font-size: 0.78rem;
 }
 
-.music-credit a {
-  color: var(--gold-light);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
 .sound-toggle {
   position: fixed;
   right: max(20px, env(safe-area-inset-right, 0px));
