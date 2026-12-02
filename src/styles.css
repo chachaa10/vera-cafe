@@ -1506,6 +1506,96 @@ img {
   font-size: 0.78rem;
 }
 
+.music-credit a {
+  color: var(--gold-light);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.sound-toggle {
+  position: fixed;
+  right: max(20px, env(safe-area-inset-right, 0px));
+  bottom: max(20px, env(safe-area-inset-bottom, 0px));
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 48px;
+  min-height: 48px;
+  padding: 0 18px;
+  border: 1px solid rgba(247, 240, 227, 0.28);
+  border-radius: 999px;
+  background: rgba(4, 43, 49, 0.9);
+  color: var(--cream);
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.24);
+  backdrop-filter: blur(12px);
+  cursor: pointer;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition:
+    transform 500ms var(--ease),
+    background-color 500ms var(--ease),
+    border-color 500ms var(--ease);
+}
+
+.sound-toggle:hover {
+  border-color: var(--gold-light);
+  transform: translateY(-3px);
+}
+
+.sound-toggle.is-on {
+  border-color: rgba(240, 210, 154, 0.55);
+  background: rgba(7, 59, 67, 0.94);
+}
+
+.sound-toggle__bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 16px;
+}
+
+.sound-toggle__bars i {
+  display: block;
+  width: 3px;
+  height: 6px;
+  border-radius: 2px;
+  background: var(--gold-light);
+  transform-origin: bottom;
+}
+
+.sound-toggle__bars i:nth-child(2) {
+  height: 12px;
+}
+
+.sound-toggle__bars i:nth-child(3) {
+  height: 9px;
+}
+
+.sound-toggle.is-on .sound-toggle__bars i {
+  animation: sound-pulse 1400ms var(--ease) infinite;
+}
+
+.sound-toggle.is-on .sound-toggle__bars i:nth-child(2) {
+  animation-delay: 180ms;
+}
+
+.sound-toggle.is-on .sound-toggle__bars i:nth-child(3) {
+  animation-delay: 360ms;
+}
+
+@keyframes sound-pulse {
+  0%,
+  100% {
+    transform: scaleY(0.55);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
 /* Responsive */
 
 @media (max-width: 1024px) {
@@ -1731,6 +1821,13 @@ img {
 
   .footer__inner {
     justify-content: flex-start;
+  }
+
+  .sound-toggle {
+    right: max(16px, env(safe-area-inset-right, 0px));
+    bottom: max(16px, env(safe-area-inset-bottom, 0px));
+    padding-inline: 14px;
+    font-size: 0.68rem;
   }
 }
 

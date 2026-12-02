@@ -8,6 +8,7 @@ import FeaturedMenu from './components/FeaturedMenu.jsx';
 import FullMenu from './components/FullMenu.jsx';
 import VisitUs from './components/VisitUs.jsx';
 import SiteFooter from './components/SiteFooter.jsx';
+import AmbientSound from './components/AmbientSound.jsx';
 
 const hasSeenIntro = () => {
   try {
@@ -49,6 +50,7 @@ export default function App() {
           <VisitUs />
         </main>
         <SiteFooter />
+        <AmbientSound />
       </div>
     </>
   );
